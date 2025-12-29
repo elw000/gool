@@ -1,0 +1,90 @@
+.app-header {
+  background: #3a3a3a;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.header-left h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.header-center {
+  flex: 1;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+.exercise-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  font-style: italic;
+}
+
+.header-right {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.header-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.header-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.header-btn:active {
+  transform: translateY(0);
+}
+
+.header-btn.share {
+  background: #2196F3;
+}
+
+.header-btn.share:hover {
+  background: #1976D2;
+}
+
+.header-btn.new {
+  background: #F44336;
+}
+
+.header-btn.new:hover {
+  background: #D32F2F;
+}
+
+.header-btn.load {
+  background: #FF9800;
+}
+
+.header-btn.load:hover {
+  background: #F57C00;
+}
+
+.header-btn.save {
+  background: #4CAF50;
+}
+
+.header-btn.save:hover {
+  background: #388E3C;
+}

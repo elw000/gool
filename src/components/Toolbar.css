@@ -1,0 +1,85 @@
+.toolbar {
+  background-color: #ffffff;
+  width: 56px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 6px;
+  border-right: 1px solid #e5e7eb;
+  box-shadow: 1px 0 3px rgba(0, 0, 0, 0.05);
+  z-index: 50;
+  overflow-y: auto;
+}
+
+.toolbar-btn {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  color: #6b7280;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.toolbar-btn:hover {
+  background-color: #f9fafb;
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.toolbar-btn.active {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(37, 99, 235, 0.3);
+}
+
+.toolbar-btn.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.toolbar-btn.disabled:hover {
+  background-color: #ffffff;
+  border-color: #e5e7eb;
+  color: #6b7280;
+}
+
+.tool-icon {
+  font-size: 16px;
+}
+
+.tool-emoji {
+  font-size: 18px;
+  line-height: 1;
+  user-select: none;
+}
+
+.toolbar-btn.active .tool-emoji {
+  filter: brightness(1.2);
+}
+
+/* Scrollbar for overflow */
+.toolbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.toolbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.toolbar::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 2px;
+}
+
+.toolbar::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
